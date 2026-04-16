@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/JavaMavenTaskForAcademy.iml" filepath="$PROJECT_DIR$/JavaMavenTaskForAcademy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeometryApp.iml" filepath="$PROJECT_DIR$/GeometryApp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeometryLibrary.iml" filepath="$PROJECT_DIR$/GeometryLibrary.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeometryProjects.iml" filepath="$PROJECT_DIR$/GeometryProjects.iml" />
     </modules>
   </component>
 </project>
